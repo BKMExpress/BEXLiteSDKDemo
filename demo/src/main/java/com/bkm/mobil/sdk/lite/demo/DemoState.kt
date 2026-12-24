@@ -33,7 +33,7 @@ data class DemoFormState(
     val transactionType: TransactionType = TransactionType.SALE,
     /** Used by demo dashboard pay only (passed when starting client flow). */
     val paymentSecurity: PaymentSecurity = PaymentSecurity.NONE,
-    val environment: BexEnvironment = BexEnvironment.DEV
+    val environment: BexEnvironment = BexEnvironment.TEST
 ) {
     fun toInitParams(): SdkInitParams? {
         if (token.isBlank() ||
